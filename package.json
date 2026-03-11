@@ -1,0 +1,16 @@
+{
+  "name": "food-delivery-platform",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/backend",
+    "apps/admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:admin": "npm run dev --workspace admin",
+    "build:backend": "npm run build --workspace backend",
+    "build:admin": "npm run build --workspace admin"
+  }
+}
+

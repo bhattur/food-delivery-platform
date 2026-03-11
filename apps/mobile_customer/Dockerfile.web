@@ -1,0 +1,11 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+RUN npm install -g serve
+
+COPY apps/mobile_customer/build/web ./dist
+
+EXPOSE 4180
+
+CMD ["serve", "-s", "dist", "-l", "4180"]
